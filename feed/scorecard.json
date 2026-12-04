@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-04T04:06:35.765Z",
+ "generated_at": "2026-12-04T13:52:26.774Z",
  "window": {
   "from": "2026-11-08T02:16:50.113Z",
-  "to": "2026-12-04T04:06:35.765Z",
-  "runs": 119
+  "to": "2026-12-04T13:52:26.774Z",
+  "runs": 120
  },
  "collector": {
-  "runs": 119,
+  "runs": 120,
   "longest_gap_between_runs_min": 1256,
-  "gaps_over_10_min": 117
+  "gaps_over_10_min": 118
  },
  "sources": [
   {
@@ -71,8 +71,8 @@
    "group": "gov",
    "every_min": 5,
    "off": null,
-   "reads": 332,
-   "reads_ok": 328,
+   "reads": 333,
+   "reads_ok": 329,
    "reads_failed": 4,
    "errors": [
     {
@@ -91,8 +91,8 @@
     "max": 23465
    },
    "newest_published_at": "2026-12-01T21:00:00Z",
-   "newest_age_min": 3307,
-   "last_ok_at": "2026-12-04T04:06:35.510Z",
+   "newest_age_min": 3892,
+   "last_ok_at": "2026-12-04T13:52:26.558Z",
    "last_error": null,
    "last_error_at": "2026-11-20T21:13:27.790Z",
    "skipped": null
@@ -130,8 +130,8 @@
    "group": "gov",
    "every_min": 15,
    "off": null,
-   "reads": 152,
-   "reads_ok": 152,
+   "reads": 153,
+   "reads_ok": 153,
    "reads_failed": 0,
    "errors": [],
    "longest_without_good_read_min": 1256,
@@ -145,8 +145,8 @@
     "max": 43226
    },
    "newest_published_at": "2026-12-03T14:50:00Z",
-   "newest_age_min": 797,
-   "last_ok_at": "2026-12-04T04:06:35.518Z",
+   "newest_age_min": 1382,
+   "last_ok_at": "2026-12-04T13:52:26.601Z",
    "last_error": null,
    "last_error_at": null,
    "skipped": null
@@ -157,23 +157,23 @@
    "group": "gov",
    "every_min": 30,
    "off": null,
-   "reads": 116,
-   "reads_ok": 116,
+   "reads": 117,
+   "reads_ok": 117,
    "reads_failed": 0,
    "errors": [],
    "longest_without_good_read_min": 1256,
-   "items": 1883,
+   "items": 1983,
    "items_backfill": 104,
-   "items_live": 1779,
+   "items_live": 1879,
    "lag_s": {
-    "n": 1779,
-    "median": 18253,
-    "p90": 40565,
+    "n": 1879,
+    "median": 18169,
+    "p90": 32371,
     "max": 49565
    },
-   "newest_published_at": "2026-12-03T21:15:00Z",
-   "newest_age_min": 412,
-   "last_ok_at": "2026-12-04T04:06:35.688Z",
+   "newest_published_at": "2026-12-04T13:45:00Z",
+   "newest_age_min": 7,
+   "last_ok_at": "2026-12-04T13:52:26.583Z",
    "last_error": null,
    "last_error_at": null,
    "skipped": null
@@ -184,23 +184,23 @@
    "group": "outlet",
    "every_min": 5,
    "off": null,
-   "reads": 332,
-   "reads_ok": 332,
+   "reads": 333,
+   "reads_ok": 333,
    "reads_failed": 0,
    "errors": [],
    "longest_without_good_read_min": 1256,
-   "items": 86,
+   "items": 88,
    "items_backfill": 10,
-   "items_live": 76,
+   "items_live": 78,
    "lag_s": {
-    "n": 76,
+    "n": 78,
     "median": 9874,
-    "p90": 31669,
+    "p90": 28471,
     "max": 74029
    },
-   "newest_published_at": "2026-12-03T19:17:02Z",
-   "newest_age_min": 530,
-   "last_ok_at": "2026-12-04T04:06:35.564Z",
+   "newest_published_at": "2026-12-04T12:00:00Z",
+   "newest_age_min": 112,
+   "last_ok_at": "2026-12-04T13:52:26.673Z",
    "last_error": null,
    "last_error_at": null,
    "skipped": null
@@ -211,23 +211,23 @@
    "group": "outlet",
    "every_min": 30,
    "off": null,
-   "reads": 116,
-   "reads_ok": 116,
+   "reads": 117,
+   "reads_ok": 117,
    "reads_failed": 0,
    "errors": [],
    "longest_without_good_read_min": 1256,
-   "items": 52,
+   "items": 53,
    "items_backfill": 25,
-   "items_live": 27,
+   "items_live": 28,
    "lag_s": {
-    "n": 27,
+    "n": 28,
     "median": 18242,
     "p90": 33175,
     "max": 49956
    },
-   "newest_published_at": "2026-12-02T13:37:00Z",
-   "newest_age_min": 2310,
-   "last_ok_at": "2026-12-04T04:06:35.649Z",
+   "newest_published_at": "2026-12-04T13:34:16Z",
+   "newest_age_min": 18,
+   "last_ok_at": "2026-12-04T13:52:26.683Z",
    "last_error": null,
    "last_error_at": null,
    "skipped": null
@@ -235,7 +235,7 @@
  ],
  "broken": [],
  "stories": {
-  "total": 2080,
+  "total": 2183,
   "with_more_than_one_source": 0,
   "sightings": 0,
   "trail_s_median": null
