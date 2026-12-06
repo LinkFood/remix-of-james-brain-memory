@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-06T01:36:21.414Z",
+ "generated_at": "2026-12-06T09:27:56.962Z",
  "window": {
   "from": "2026-11-08T02:16:50.113Z",
-  "to": "2026-12-06T01:36:21.414Z",
-  "runs": 127
+  "to": "2026-12-06T09:27:56.962Z",
+  "runs": 128
  },
  "collector": {
-  "runs": 127,
+  "runs": 128,
   "longest_gap_between_runs_min": 1256,
-  "gaps_over_10_min": 125
+  "gaps_over_10_min": 126
  },
  "sources": [
   {
@@ -71,8 +71,8 @@
    "group": "gov",
    "every_min": 5,
    "off": null,
-   "reads": 351,
-   "reads_ok": 347,
+   "reads": 352,
+   "reads_ok": 348,
    "reads_failed": 4,
    "errors": [
     {
@@ -91,8 +91,8 @@
     "max": 23465
    },
    "newest_published_at": "2026-12-04T21:30:00Z",
-   "newest_age_min": 1686,
-   "last_ok_at": "2026-12-06T01:36:21.146Z",
+   "newest_age_min": 2158,
+   "last_ok_at": "2026-12-06T09:27:56.806Z",
    "last_error": null,
    "last_error_at": "2026-11-20T21:13:27.790Z",
    "skipped": null
@@ -130,8 +130,8 @@
    "group": "gov",
    "every_min": 15,
    "off": null,
-   "reads": 161,
-   "reads_ok": 161,
+   "reads": 162,
+   "reads_ok": 162,
    "reads_failed": 0,
    "errors": [],
    "longest_without_good_read_min": 1256,
@@ -145,8 +145,8 @@
     "max": 43226
    },
    "newest_published_at": "2026-12-04T21:00:00Z",
-   "newest_age_min": 1716,
-   "last_ok_at": "2026-12-06T01:36:21.157Z",
+   "newest_age_min": 2188,
+   "last_ok_at": "2026-12-06T09:27:56.742Z",
    "last_error": null,
    "last_error_at": null,
    "skipped": null
@@ -157,8 +157,8 @@
    "group": "gov",
    "every_min": 30,
    "off": null,
-   "reads": 123,
-   "reads_ok": 123,
+   "reads": 124,
+   "reads_ok": 124,
    "reads_failed": 0,
    "errors": [],
    "longest_without_good_read_min": 1256,
@@ -172,8 +172,8 @@
     "max": 49565
    },
    "newest_published_at": "2026-12-04T23:20:00Z",
-   "newest_age_min": 1576,
-   "last_ok_at": "2026-12-06T01:36:21.332Z",
+   "newest_age_min": 2048,
+   "last_ok_at": "2026-12-06T09:27:56.907Z",
    "last_error": null,
    "last_error_at": null,
    "skipped": null
@@ -184,8 +184,8 @@
    "group": "outlet",
    "every_min": 5,
    "off": null,
-   "reads": 351,
-   "reads_ok": 351,
+   "reads": 352,
+   "reads_ok": 352,
    "reads_failed": 0,
    "errors": [],
    "longest_without_good_read_min": 1256,
@@ -199,8 +199,8 @@
     "max": 74029
    },
    "newest_published_at": "2026-12-05T12:39:55Z",
-   "newest_age_min": 776,
-   "last_ok_at": "2026-12-06T01:36:21.344Z",
+   "newest_age_min": 1248,
+   "last_ok_at": "2026-12-06T09:27:56.788Z",
    "last_error": null,
    "last_error_at": null,
    "skipped": null
@@ -211,8 +211,8 @@
    "group": "outlet",
    "every_min": 30,
    "off": null,
-   "reads": 123,
-   "reads_ok": 123,
+   "reads": 124,
+   "reads_ok": 124,
    "reads_failed": 0,
    "errors": [],
    "longest_without_good_read_min": 1256,
@@ -226,8 +226,8 @@
     "max": 49956
    },
    "newest_published_at": "2026-12-04T13:34:16Z",
-   "newest_age_min": 2162,
-   "last_ok_at": "2026-12-06T01:36:21.327Z",
+   "newest_age_min": 2634,
+   "last_ok_at": "2026-12-06T09:27:56.793Z",
    "last_error": null,
    "last_error_at": null,
    "skipped": null
