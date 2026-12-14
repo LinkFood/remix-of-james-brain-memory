@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-14T02:02:08.788Z",
+ "generated_at": "2026-12-14T17:14:10.993Z",
  "window": {
   "from": "2026-11-08T02:16:50.113Z",
-  "to": "2026-12-14T02:02:08.788Z",
-  "runs": 153
+  "to": "2026-12-14T17:14:10.993Z",
+  "runs": 154
  },
  "collector": {
-  "runs": 153,
+  "runs": 154,
   "longest_gap_between_runs_min": 1256,
-  "gaps_over_10_min": 151
+  "gaps_over_10_min": 152
  },
  "sources": [
   {
@@ -71,8 +71,8 @@
    "group": "gov",
    "every_min": 5,
    "off": null,
-   "reads": 437,
-   "reads_ok": 433,
+   "reads": 438,
+   "reads_ok": 434,
    "reads_failed": 4,
    "errors": [
     {
@@ -81,18 +81,18 @@
     }
    ],
    "longest_without_good_read_min": 1256,
-   "items": 48,
+   "items": 49,
    "items_backfill": 20,
-   "items_live": 28,
+   "items_live": 29,
    "lag_s": {
-    "n": 28,
+    "n": 29,
     "median": 28526,
     "p90": 3491170,
     "max": 5147170
    },
    "newest_published_at": "2026-12-11T16:00:00Z",
-   "newest_age_min": 3482,
-   "last_ok_at": "2026-12-14T02:02:08.544Z",
+   "newest_age_min": 4394,
+   "last_ok_at": "2026-12-14T17:14:10.681Z",
    "last_error": null,
    "last_error_at": "2026-11-20T21:13:27.790Z",
    "skipped": null
@@ -130,8 +130,8 @@
    "group": "gov",
    "every_min": 15,
    "off": null,
-   "reads": 197,
-   "reads_ok": 197,
+   "reads": 198,
+   "reads_ok": 198,
    "reads_failed": 0,
    "errors": [],
    "longest_without_good_read_min": 1256,
@@ -145,8 +145,8 @@
     "max": 43226
    },
    "newest_published_at": "2026-12-10T22:30:00Z",
-   "newest_age_min": 4532,
-   "last_ok_at": "2026-12-14T02:02:08.551Z",
+   "newest_age_min": 5444,
+   "last_ok_at": "2026-12-14T17:14:10.716Z",
    "last_error": null,
    "last_error_at": null,
    "skipped": null
@@ -157,23 +157,23 @@
    "group": "gov",
    "every_min": 30,
    "off": null,
-   "reads": 149,
-   "reads_ok": 149,
+   "reads": 150,
+   "reads_ok": 150,
    "reads_failed": 0,
    "errors": [],
    "longest_without_good_read_min": 1256,
-   "items": 2571,
+   "items": 2693,
    "items_backfill": 105,
-   "items_live": 2466,
+   "items_live": 2588,
    "lag_s": {
-    "n": 2466,
+    "n": 2588,
     "median": 18169,
     "p90": 39326,
     "max": 51276
    },
-   "newest_published_at": "2026-12-11T22:05:00Z",
-   "newest_age_min": 3117,
-   "last_ok_at": "2026-12-14T02:02:08.728Z",
+   "newest_published_at": "2026-12-14T16:15:00Z",
+   "newest_age_min": 59,
+   "last_ok_at": "2026-12-14T17:14:10.791Z",
    "last_error": null,
    "last_error_at": null,
    "skipped": null
@@ -184,8 +184,8 @@
    "group": "outlet",
    "every_min": 5,
    "off": null,
-   "reads": 437,
-   "reads_ok": 437,
+   "reads": 438,
+   "reads_ok": 438,
    "reads_failed": 0,
    "errors": [],
    "longest_without_good_read_min": 1256,
@@ -199,8 +199,8 @@
     "max": 140374
    },
    "newest_published_at": "2026-12-13T12:15:47Z",
-   "newest_age_min": 826,
-   "last_ok_at": "2026-12-14T02:02:08.605Z",
+   "newest_age_min": 1738,
+   "last_ok_at": "2026-12-14T17:14:10.877Z",
    "last_error": null,
    "last_error_at": null,
    "skipped": null
@@ -211,23 +211,23 @@
    "group": "outlet",
    "every_min": 30,
    "off": null,
-   "reads": 149,
-   "reads_ok": 149,
+   "reads": 150,
+   "reads_ok": 150,
    "reads_failed": 0,
    "errors": [],
    "longest_without_good_read_min": 1256,
-   "items": 63,
+   "items": 64,
    "items_backfill": 25,
-   "items_live": 38,
+   "items_live": 39,
    "lag_s": {
-    "n": 38,
-    "median": 18505,
+    "n": 39,
+    "median": 18334,
     "p90": 33142,
     "max": 49956
    },
-   "newest_published_at": "2026-12-12T22:03:18Z",
-   "newest_age_min": 1679,
-   "last_ok_at": "2026-12-14T02:02:08.597Z",
+   "newest_published_at": "2026-12-14T13:45:54Z",
+   "newest_age_min": 208,
+   "last_ok_at": "2026-12-14T17:14:10.928Z",
    "last_error": null,
    "last_error_at": null,
    "skipped": null
@@ -235,7 +235,7 @@
  ],
  "broken": [],
  "stories": {
-  "total": 2833,
+  "total": 2957,
   "with_more_than_one_source": 0,
   "sightings": 0,
   "trail_s_median": null
