@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-16T06:53:11.815Z",
+ "generated_at": "2026-12-16T06:53:27.409Z",
  "window": {
   "from": "2026-11-08T02:16:50.113Z",
-  "to": "2026-12-16T06:53:11.815Z",
-  "runs": 158
+  "to": "2026-12-16T06:53:27.409Z",
+  "runs": 159
  },
  "collector": {
-  "runs": 158,
+  "runs": 159,
   "longest_gap_between_runs_min": 1256,
-  "gaps_over_10_min": 156
+  "gaps_over_10_min": 157
  },
  "sources": [
   {
@@ -226,7 +226,7 @@
     "max": 49956
    },
    "newest_published_at": "2026-12-15T20:54:55Z",
-   "newest_age_min": 598,
+   "newest_age_min": 599,
    "last_ok_at": "2026-12-16T06:28:11.463Z",
    "last_error": null,
    "last_error_at": null,
