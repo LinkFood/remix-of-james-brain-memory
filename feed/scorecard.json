@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T10:26:55.707Z",
+ "generated_at": "2026-12-17T16:49:42.258Z",
  "window": {
   "from": "2026-11-08T02:16:50.113Z",
-  "to": "2026-12-17T10:26:55.707Z",
-  "runs": 166
+  "to": "2026-12-17T16:49:42.258Z",
+  "runs": 167
  },
  "collector": {
-  "runs": 166,
+  "runs": 167,
   "longest_gap_between_runs_min": 1256,
-  "gaps_over_10_min": 164
+  "gaps_over_10_min": 165
  },
  "sources": [
   {
@@ -71,8 +71,8 @@
    "group": "gov",
    "every_min": 5,
    "off": null,
-   "reads": 485,
-   "reads_ok": 480,
+   "reads": 486,
+   "reads_ok": 481,
    "reads_failed": 5,
    "errors": [
     {
@@ -81,18 +81,18 @@
     }
    ],
    "longest_without_good_read_min": 1256,
-   "items": 49,
+   "items": 51,
    "items_backfill": 20,
-   "items_live": 29,
+   "items_live": 31,
    "lag_s": {
-    "n": 29,
-    "median": 28526,
+    "n": 31,
+    "median": 23465,
     "p90": 3491170,
     "max": 5147170
    },
-   "newest_published_at": "2026-12-11T16:00:00Z",
-   "newest_age_min": 8307,
-   "last_ok_at": "2026-12-17T10:26:55.481Z",
+   "newest_published_at": "2026-12-17T16:00:00Z",
+   "newest_age_min": 50,
+   "last_ok_at": "2026-12-17T16:49:42.002Z",
    "last_error": null,
    "last_error_at": "2026-12-16T23:34:17.228Z",
    "skipped": null
@@ -130,8 +130,8 @@
    "group": "gov",
    "every_min": 15,
    "off": null,
-   "reads": 215,
-   "reads_ok": 215,
+   "reads": 216,
+   "reads_ok": 216,
    "reads_failed": 0,
    "errors": [],
    "longest_without_good_read_min": 1256,
@@ -145,8 +145,8 @@
     "max": 53891
    },
    "newest_published_at": "2026-12-16T15:00:00Z",
-   "newest_age_min": 1167,
-   "last_ok_at": "2026-12-17T10:26:55.499Z",
+   "newest_age_min": 1550,
+   "last_ok_at": "2026-12-17T16:49:42.008Z",
    "last_error": null,
    "last_error_at": null,
    "skipped": null
@@ -157,23 +157,23 @@
    "group": "gov",
    "every_min": 30,
    "off": null,
-   "reads": 161,
-   "reads_ok": 161,
+   "reads": 162,
+   "reads_ok": 162,
    "reads_failed": 0,
    "errors": [],
    "longest_without_good_read_min": 1256,
-   "items": 2899,
+   "items": 3002,
    "items_backfill": 105,
-   "items_live": 2794,
+   "items_live": 2897,
    "lag_s": {
-    "n": 2794,
-    "median": 18169,
+    "n": 2897,
+    "median": 18097,
     "p90": 39326,
     "max": 60191
    },
-   "newest_published_at": "2026-12-16T16:15:00Z",
-   "newest_age_min": 1092,
-   "last_ok_at": "2026-12-17T10:26:55.522Z",
+   "newest_published_at": "2026-12-17T16:15:00Z",
+   "newest_age_min": 35,
+   "last_ok_at": "2026-12-17T16:49:42.015Z",
    "last_error": null,
    "last_error_at": null,
    "skipped": null
@@ -184,8 +184,8 @@
    "group": "outlet",
    "every_min": 5,
    "off": null,
-   "reads": 485,
-   "reads_ok": 485,
+   "reads": 486,
+   "reads_ok": 486,
    "reads_failed": 0,
    "errors": [],
    "longest_without_good_read_min": 1256,
@@ -199,8 +199,8 @@
     "max": 140374
    },
    "newest_published_at": "2026-12-17T10:00:00Z",
-   "newest_age_min": 27,
-   "last_ok_at": "2026-12-17T10:26:55.568Z",
+   "newest_age_min": 410,
+   "last_ok_at": "2026-12-17T16:49:42.193Z",
    "last_error": null,
    "last_error_at": null,
    "skipped": null
@@ -211,23 +211,23 @@
    "group": "outlet",
    "every_min": 30,
    "off": null,
-   "reads": 161,
-   "reads_ok": 161,
+   "reads": 162,
+   "reads_ok": 162,
    "reads_failed": 0,
    "errors": [],
    "longest_without_good_read_min": 1256,
-   "items": 67,
+   "items": 68,
    "items_backfill": 25,
-   "items_live": 42,
+   "items_live": 43,
    "lag_s": {
-    "n": 42,
-    "median": 18334,
+    "n": 43,
+    "median": 18242,
     "p90": 33175,
     "max": 49956
    },
-   "newest_published_at": "2026-12-16T19:37:40Z",
-   "newest_age_min": 889,
-   "last_ok_at": "2026-12-17T10:26:55.641Z",
+   "newest_published_at": "2026-12-17T13:47:01Z",
+   "newest_age_min": 183,
+   "last_ok_at": "2026-12-17T16:49:42.162Z",
    "last_error": null,
    "last_error_at": null,
    "skipped": null
@@ -235,7 +235,7 @@
  ],
  "broken": [],
  "stories": {
-  "total": 3182,
+  "total": 3288,
   "with_more_than_one_source": 0,
   "sightings": 0,
   "trail_s_median": null
