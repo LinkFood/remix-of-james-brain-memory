@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T20:29:32.606Z",
+ "generated_at": "2026-12-25T20:29:48.492Z",
  "window": {
   "from": "2026-11-08T02:16:50.113Z",
-  "to": "2026-12-25T20:29:32.606Z",
-  "runs": 217
+  "to": "2026-12-25T20:29:48.492Z",
+  "runs": 218
  },
  "collector": {
-  "runs": 217,
+  "runs": 218,
   "longest_gap_between_runs_min": 1256,
-  "gaps_over_10_min": 215
+  "gaps_over_10_min": 216
  },
  "sources": [
   {
